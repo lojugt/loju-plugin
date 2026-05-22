@@ -1,6 +1,6 @@
 {
   "name": "loju-publisher",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Obsidian extension to publish notes with publish: true in frontmatter to Loju",
   "main": "main.js",
   "scripts": {

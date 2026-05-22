@@ -1,7 +1,7 @@
 {
-  "id": "loju",
+  "id": "lojugt",
   "name": "Loju",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "minAppVersion": "0.15.0",
   "description": "Publishes frontmatter publish:true notes directly to Loju.",
   "author": "Loju",

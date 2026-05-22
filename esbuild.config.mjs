@@ -42,7 +42,7 @@ esbuild.build({
 	outfile: "main.js",
 }).then(() => {
 	console.log("Build complete.");
-	const vaultPluginDir = "C:/Users/tim_g/OneDrive/Documents/postal/.obsidian/plugins/obsidian-denokv-publisher";
+	const vaultPluginDir = "C:/Users/tim_g/OneDrive/Documents/postal/.obsidian/plugins/lojugt";
 	fs.mkdirSync(vaultPluginDir, { recursive: true });
 	fs.copyFileSync("main.js", path.join(vaultPluginDir, "main.js"));
 	fs.copyFileSync("manifest.json", path.join(vaultPluginDir, "manifest.json"));
